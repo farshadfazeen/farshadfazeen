@@ -11,7 +11,7 @@
 
 <br/>
 
-<a href="https://farshad-portfolio7.vercel.app/">
+<a href="https://https://farshad-portfolio-opal.vercel.app/">
   <img src="https://img.shields.io/badge/PORTFOLIO-2563EB?style=for-the-badge&logo=vercel&logoColor=white"/>
 </a>
 <a href="https://www.linkedin.com/in/mfarshad07/">
@@ -474,7 +474,7 @@ Currently open to internship and entry-level opportunities where I can contribut
 
 <div align="center">
 
-<a href="https://farshad-portfolio7.vercel.app/">
+<a href="https://https://farshad-portfolio-opal.vercel.app/">
   <img src="https://img.shields.io/badge/VISIT%20MY%20PORTFOLIO-2563EB?style=for-the-badge&logo=vercel&logoColor=white"/>
 </a>
 
@@ -488,7 +488,7 @@ Currently open to internship and entry-level opportunities where I can contribut
 
 <br/><br/>
 
-**Portfolio:** [farshad-portfolio7.vercel.app](https://farshad-portfolio7.vercel.app/)
+**Portfolio:** [https://farshad-portfolio-opal.vercel.app](https://https://farshad-portfolio-opal.vercel.app/)
 
 **LinkedIn:** [linkedin.com/in/mfarshad07](https://www.linkedin.com/in/mfarshad07/)
 
